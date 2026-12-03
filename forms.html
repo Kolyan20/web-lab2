@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Формы</title>
+  <style>
+    body { font-family: "Times New Roman", serif; margin: 20px; }
+    td.l { text-align: right; vertical-align: top; }
+    .reg { font-family: Verdana, Arial, sans-serif; font-size: 13px; width: 440px; }
+    .reg h1 { font-family: "Times New Roman", serif; font-weight: normal; font-size: 26px; margin: 0; }
+    .reg textarea { width: 430px; height: 115px; }
+  </style>
+<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="layout.css"></head>
+<body>
+<nav aria-label="Разделы"><a href="index.html">Главная</a><a href="tables.html">Таблицы</a><a href="forms.html">Формы</a><a href="css.html">CSS</a></nav>
+<h2>2.3 Формы</h2><p>Учебные формы. Используйте вымышленные данные.</p>
+
+<h3>А.</h3>
+<form action="#" method="post">
+  <h1>ЗАО Птицефабрика №1</h1>
+  <table cellspacing="2" cellpadding="1">
+    <tr><td class="l">Фамилия</td><td><input type="text" name="surname" size="30"></td></tr>
+    <tr><td class="l">Инициалы</td><td><input type="text" name="initials" size="30"></td></tr>
+    <tr><td class="l">Пароль</td><td><input type="password" name="pass" size="30"></td></tr>
+    <tr><td class="l">Адрес получателя</td><td><input type="text" name="address" size="60"></td></tr>
+    <tr><td class="l">Количество</td><td><input type="number" min="1" name="qty" size="10"></td></tr>
+    <tr>
+      <td class="l">Тип</td>
+      <td>
+        <select name="type1">
+          <option>Куриные</option>
+          <option>Утиные</option>
+          <option>Гусиные</option>
+        </select>
+        <select name="type2">
+          <option>Отборные</option>
+          <option>Первая категория</option>
+          <option>Вторая категория</option>
+        </select>
+      </td>
+    </tr>
+    <tr>
+      <td class="l">Доставка</td>
+      <td>
+        <input type="radio" name="delivery" value="post">Почтой
+        <input type="radio" name="delivery" value="email">Электронно
+        <input type="radio" name="delivery" value="courier">Курьером
+      </td>
+    </tr>
+    <tr><td class="l">Требуется накладная</td><td><input type="checkbox" name="invoice"></td></tr>
+    <tr><td class="l">Дополнительная информация</td><td><textarea name="info" rows="3" cols="50"></textarea></td></tr>
+    <tr>
+      <td></td>
+      <td><input type="submit" value="Заказать"> <input type="reset" value="Отменить"></td>
+    </tr>
+  </table>
+<output aria-live="polite"></output></form>
+
+<hr>
+
+<h3>Б.</h3>
+<form action="#" method="post" enctype="multipart/form-data" class="reg">
+  <h1>Пример формы регистрации сайта</h1>
+  <label for="login">Логин:</label><br>
+  <input type="text" id="login" name="login" size="15"><br>
+  <label for="pw">Пароль:</label><br>
+  <input type="password" id="pw" name="pw" size="15" autocomplete="new-password"><br>
+  <label for="url">URL-адрес сайта:</label><br>
+  <input type="text" id="url" name="url" size="15" placeholder="https://example.com"><br>
+  <label for="title">Название сайта:</label><br>
+  <input type="text" id="title" name="title" size="15"><br>
+  <label for="descr">Описание сайта:</label><br>
+  <textarea id="descr" name="descr"></textarea><br>
+  <label for="theme">Тема сайта:</label><br>
+  <select id="theme" name="theme">
+    <option>Тема не выбрана</option>
+    <option>Новости</option>
+    <option>Развлечения</option>
+    <option>Образование</option>
+  </select><br>
+  <label for="banner">Баннер 88x31:</label><br>
+  <input type="file" id="banner" name="banner"><br><br>
+  <input type="reset" value="Очистить">
+  <input type="submit" value="Отправить">
+<output aria-live="polite"></output></form>
+<script src="forms.js"></script></body>
+</html>

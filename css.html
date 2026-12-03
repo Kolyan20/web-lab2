@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Таблицы в HTML</title>
+  <!-- 1. Внешний CSS: подключение файла стилей -->
+  <link rel="stylesheet" href="style.css">
+  <!-- 2. Внутренний CSS: тег style -->
+  <style>
+    h2 { color: purple; font-family: "Times New Roman", serif; }
+    .cyan-bg { background: aqua; }
+    .yellow-bg { background: yellow; }
+    .gray-bg { background: #bfbfbf; }
+    .big { font-size: 20px; }
+    #desc { background: fuchsia; font-weight: bold; font-style: italic; }
+    #tbl td, #tbl th { border: 1px solid #000; text-align: center; }
+  </style>
+<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="layout.css"></head>
+<body>
+<nav aria-label="Разделы"><a href="index.html">Главная</a><a href="tables.html">Таблицы</a><a href="forms.html">Формы</a><a href="css.html">CSS</a></nav>
+
+<!-- 3. Встроенный CSS: атрибут style -->
+<h1 style="text-align:center; color:blue; letter-spacing:8px;">Таблицы в HTML</h1>
+
+<p class="cyan-bg" style="text-align:center;">
+  Одним из наиболее мощных и широко применяемых в <b class="sans">HTML</b> средств являются
+  <i class="big">таблицы</i>.
+</p>
+
+<p class="yellow-bg" style="text-align:right;">
+  <u>Понятие табличного представления данных не нуждается в дополнительном пояснении.</u>
+  <span class="gray-bg">В HTML таблицы используются не только традиционно, как метод представления
+  данных, но и как средство форматирования Web-страниц.</span>
+</p>
+
+<h2>Создание простейших HTML-таблиц</h2>
+
+<p><span id="desc">Описание</span> <u>таблиц</u> <u style="color:blue">должно</u> располагаться внутри раздела документа &lt;BODY&gt;.</p>
+
+<p class="center">Каждая <a href="#tbl">таблица</a> должна <span class="big">начинаться</span> тэгом &lt;TABLE&gt; и завершаться тэгом &lt;/TABLE&gt;.</p>
+
+<p class="gray-bg center">
+  <b><i style="color:blue">Каждая</i></b> строка начинается тэгом &lt;TR&gt; (Table Row) и завершается тэгом &lt;/TR&gt;.
+  <b><i style="color:red">Отдельная</i></b> ячейка в строке обрамляется парой тэгов &lt;TD&gt; и &lt;/TD&gt;
+  (Table Data) или &lt;TH&gt; и &lt;/TH&gt; (Table Header).
+</p>
+
+<p align="right"><b>Таблица 1</b></p>
+<p class="center" style="color:blue; font-weight:bold; font-style:italic;">Математические выражения</p>
+
+<table id="tbl" align="center" cellspacing="0" width="100%">
+  <tr>
+    <th style="background:#fff; color:#000;"><i>Поле1</i></th>
+    <th style="background:#000; color:#fff;">Поле 2</th>
+    <th style="background:aqua; color:blue;">Поле 3</th>
+    <th style="background:#ff99cc;"><i><u>Поле 4</u></i></th>
+    <th style="background:yellow;">П о л е 5</th>
+  </tr>
+  <tr>
+    <td style="color:blue;">(a+b)<sup>2</sup></td>
+    <td>a<sup>2</sup>-b<sup>2</sup></td>
+    <td style="text-align:right; color:blue;">(a-b)<sup>3</sup></td>
+    <td>A<sub>1</sub>+A<sub>2</sub>+…A<sub>i</sub></td>
+    <td style="color:blue;">y=x<sup>2</sup></td>
+  </tr>
+</table>
+</body>
+</html>
